@@ -1,6 +1,8 @@
-<img width="100%" src="./ui/orbit.svg" alt="Sai Praneeth — Full-stack developer · Vibe coder. I build web and Android apps that work offline.">
+<img width="100%" src="./ui/orbit.svg" alt="Sai Praneeth — Full-stack developer · Vibe coder. Claude Certified Developer. I build web apps with Angular and Java.">
 
 <p align="center"><a href="https://saipraneeth-github.github.io/wealthledger/"><img width="29%" src="./ui/demo.svg" alt="Try WealthLedger"></a> &nbsp; <a href="https://github.com/saipraneeth-github?tab=repositories"><img width="26%" src="./ui/repos.svg" alt="All repositories"></a></p>
+
+I design web pages, build interactive frontends with Angular, and write the Java APIs behind them. I also write code for Android apps as I learn more about mobile development.
 
 ## Selected projects
 
