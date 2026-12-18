@@ -1,33 +1,11 @@
-![Hello, I’m Sai Praneeth — Full-stack developer · Vibe coder](./horizon.svg)
+<img width="100%" src="./ui/orbit.svg" alt="Sai Praneeth — Full-stack developer · Vibe coder. I build web and Android apps that work offline.">
 
-I use vibe coding to turn ideas into working prototypes, then build out the interfaces, APIs, and databases behind them. I especially like solving problems that come up offline, like keeping a checkout running when the connection drops.
+<p align="center"><a href="https://saipraneeth-github.github.io/wealthledger/"><img width="29%" src="./ui/demo.svg" alt="Try WealthLedger"></a> &nbsp; <a href="https://github.com/saipraneeth-github?tab=repositories"><img width="26%" src="./ui/repos.svg" alt="All repositories"></a></p>
 
 ## Selected projects
 
-### [WealthLedger](https://github.com/saipraneeth-github/wealthledger)　·　[Try the live demo ↗](https://saipraneeth-github.github.io/wealthledger/)
-
-How much can you invest each month and still cover an annual insurance bill? Plan a budget in rupees, match it against bank statements, and see how different choices affect your future net worth.
-
-`React` `TypeScript` `IndexedDB`
-
-### [MyAssistant](https://github.com/saipraneeth-github/Ai-Assitant)
-
-Speak a note, set a reminder, or translate a conversation offline. Speech recognition and a local Gemma model run on the Android device.
-
-`Android` `Jetpack Compose` `Gemma`
-
-### [Deal Tracker](https://github.com/saipraneeth-github/Deal-Tracker)
-
-Looking for electronics at 80% off or more? Set your city, categories, and discount range in Deal Watch to get Android alerts when a matching offer appears.
-
-`Android` `Java`
-
-### [Liquor Counter POS](https://github.com/saipraneeth-github/liquor-POS)
-
-Scan a bottle at checkout, take a UPI payment, and reconcile the shift against stock and cash. Offline bills sync when the store reconnects.
-
-`TypeScript` `React` `PostgreSQL`
-
----
-
-[Explore all repositories →](https://github.com/saipraneeth-github?tab=repositories)
+<p align="center">
+<a href="https://github.com/saipraneeth-github/wealthledger"><picture><source media="(max-width: 600px)" srcset="./ui/mobile-wealthledger.svg"><img width="49%" src="./ui/wealthledger.svg" alt="WealthLedger. Plan a budget in rupees and see how today’s choices affect future savings. React   /   TypeScript   /   IndexedDB. View repository."></picture></a>
+<a href="https://github.com/saipraneeth-github/Ai-Assitant"><picture><source media="(max-width: 600px)" srcset="./ui/mobile-Ai-Assitant.svg"><img width="49%" src="./ui/Ai-Assitant.svg" alt="MyAssistant. Take voice notes, set reminders and translate conversations on your phone. Android   /   Compose   /   Gemma. View repository."></picture></a><br><a href="https://github.com/saipraneeth-github/Deal-Tracker"><picture><source media="(max-width: 600px)" srcset="./ui/mobile-Deal-Tracker.svg"><img width="49%" src="./ui/Deal-Tracker.svg" alt="Deal Tracker. Get alerts when local deals match your city, categories and discount range. Android   /   Java. View repository."></picture></a>
+<a href="https://github.com/saipraneeth-github/liquor-POS"><picture><source media="(max-width: 600px)" srcset="./ui/mobile-liquor-POS.svg"><img width="49%" src="./ui/liquor-POS.svg" alt="Liquor Counter POS. Ring up sales offline, sync bills and reconcile stock at the end of a shift. TypeScript   /   React   /   PostgreSQL. View repository."></picture></a>
+</p>
