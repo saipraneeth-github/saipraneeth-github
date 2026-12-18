@@ -1,6 +1,6 @@
-![Hello, I’m Sai Praneeth — Android and web developer](./horizon.svg)
+![Hello, I’m Sai Praneeth — Full-stack developer · Vibe coder](./horizon.svg)
 
-I build apps that keep working when the connection drops. My projects range from a voice assistant that runs on your phone to a checkout system that saves each sale until it can sync.
+I use vibe coding to turn ideas into working prototypes, then build out the interfaces, APIs, and databases behind them. I especially like solving problems that come up offline, like keeping a checkout running when the connection drops.
 
 ## Selected projects
 
