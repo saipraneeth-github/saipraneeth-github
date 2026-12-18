@@ -16,6 +16,12 @@ Speak a note, set a reminder, or translate a conversation offline. Speech recogn
 
 `Android` `Jetpack Compose` `Gemma`
 
+### [Deal Tracker](https://github.com/saipraneeth-github/Deal-Tracker)
+
+Looking for electronics at 80% off or more? Set your city, categories, and discount range in Deal Watch to get Android alerts when a matching offer appears.
+
+`Android` `Java`
+
 ### [Liquor Counter POS](https://github.com/saipraneeth-github/liquor-POS)
 
 Scan a bottle at checkout, take a UPI payment, and reconcile the shift against stock and cash. Offline bills sync when the store reconnects.
