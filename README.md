@@ -1,4 +1,4 @@
-<img width="100%" src="./ui/orbit.svg" alt="Sai Praneeth — Full-stack developer · Vibe coder.">
+<img width="100%" src="https://raw.githubusercontent.com/saipraneeth-github/saipraneeth-github/66f992b0278a195474785456c4f605be7babce0e/ui/orbit.svg" alt="Sai Praneeth — Full-stack developer · Vibe coder.">
 
 <p align="center"><a href="https://saipraneeth-github.github.io/wealthledger/"><img width="29%" src="./ui/demo.svg" alt="Try WealthLedger"></a> &nbsp; <a href="https://github.com/saipraneeth-github?tab=repositories"><img width="26%" src="./ui/repos.svg" alt="All repositories"></a></p>
 
